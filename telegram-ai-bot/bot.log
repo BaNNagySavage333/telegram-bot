@@ -1,0 +1,18 @@
+2026-06-08 12:05:32,456 | INFO     | __main__ | Бот запускается (модель по умолчанию: gemini-2.5-flash)...
+2026-06-08 12:05:46,809 | INFO     | aiogram.dispatcher | Start polling
+2026-06-08 12:05:47,895 | INFO     | aiogram.dispatcher | Run polling for bot @BaNNagySavage_bot id=8911561644 - 'Chat GPT'
+2026-06-08 12:05:54,414 | INFO     | aiogram.event | Update id=177786309 is handled. Duration 669 ms by bot id=8911561644
+2026-06-08 12:06:05,227 | INFO     | aiogram.event | Update id=177786310 is handled. Duration 3211 ms by bot id=8911561644
+2026-06-08 12:06:06,567 | INFO     | aiogram.event | Update id=177786311 is handled. Duration 313 ms by bot id=8911561644
+2026-06-08 12:06:08,691 | INFO     | aiogram.event | Update id=177786312 is handled. Duration 344 ms by bot id=8911561644
+2026-06-08 12:06:16,558 | INFO     | aiogram.event | Update id=177786313 is handled. Duration 1351 ms by bot id=8911561644
+2026-06-08 12:06:19,250 | INFO     | aiogram.event | Update id=177786314 is handled. Duration 1112 ms by bot id=8911561644
+2026-06-08 12:06:24,217 | INFO     | aiogram.event | Update id=177786315 is handled. Duration 397 ms by bot id=8911561644
+2026-06-08 12:06:28,016 | INFO     | aiogram.event | Update id=177786316 is handled. Duration 314 ms by bot id=8911561644
+2026-06-08 12:06:30,125 | INFO     | aiogram.event | Update id=177786317 is handled. Duration 317 ms by bot id=8911561644
+2026-06-08 12:06:53,918 | INFO     | aiogram.dispatcher | Polling stopped
+2026-06-08 12:06:53,918 | ERROR    | aiogram.dispatcher | Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-06-08 12:06:53,919 | WARNING  | aiogram.dispatcher | Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8911561644)
+2026-06-08 12:06:54,177 | INFO     | __main__ | Бот остановлен.
+2026-06-08 12:06:54,178 | INFO     | aiogram.dispatcher | Polling stopped for bot @BaNNagySavage_bot id=8911561644 - 'Chat GPT'
+2026-06-08 12:06:54,181 | INFO     | __main__ | Остановка по Ctrl+C
